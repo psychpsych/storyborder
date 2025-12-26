@@ -1,0 +1,160 @@
+.card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+}
+
+.header {
+    padding: var(--space-2) var(--space-3);
+    border-bottom: 1px solid var(--border-subtle);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--bg-panel);
+}
+
+.headerInputs {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    flex: 1;
+}
+
+.metaGroup {
+    display: flex;
+    gap: 2px;
+}
+
+.metaInput {
+    width: 36px;
+    height: 24px;
+    padding: 0 4px;
+    text-align: center;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: var(--bg-input);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    color: var(--primary);
+}
+
+.metaInput:focus {
+    border-color: var(--primary);
+}
+
+.nameInput {
+    background: transparent;
+    border: none;
+    color: var(--text-primary);
+    font-weight: 600;
+    font-size: var(--text-sm);
+    outline: none;
+    width: 100%;
+}
+
+.nameInput:focus {
+    background: var(--bg-input);
+    border-radius: var(--radius-sm);
+}
+
+.copyBtn {
+    font-size: 0.7rem;
+    height: 24px;
+    padding: 0 var(--space-2);
+}
+
+.body {
+    display: grid;
+    /* On larger screens, maybe split image and text. For now stacked is safer for 300px width cards */
+    grid-template-columns: 1fr;
+}
+
+.imageCol {
+    padding: var(--space-3);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.imageArea {
+    aspect-ratio: 16 / 9;
+    background-color: #000;
+    position: relative;
+    margin-bottom: var(--space-2);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.imageContainer {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.changeImageBtn {
+    position: absolute;
+    top: var(--space-2);
+    right: var(--space-2);
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.imageContainer:hover .changeImageBtn {
+    opacity: 1;
+}
+
+.shotInfoGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: var(--space-1);
+}
+
+.compactInput {
+    font-size: 0.7rem;
+    height: 24px;
+    padding: 0 var(--space-1);
+    text-align: center;
+}
+
+.contentCol {
+    padding: var(--space-3);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+}
+
+.fieldRow {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.fieldLabel {
+    width: 50px;
+    flex-shrink: 0;
+    font-size: 0.7rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+    text-transform: uppercase;
+    text-align: right;
+}
+
+.inlineInput {
+    min-height: 56px;
+    font-size: var(--text-xs);
+    border-color: transparent;
+    background-color: rgba(255, 255, 255, 0.03);
+    resize: vertical;
+    padding: var(--space-2);
+}
+
+.inlineInput:focus {
+    border-color: var(--primary);
+    background-color: var(--bg-input);
+}

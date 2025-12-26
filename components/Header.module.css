@@ -1,0 +1,30 @@
+.header {
+    height: 64px;
+    border-bottom: 1px solid var(--border-subtle);
+    background-color: var(--bg-panel);
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.logo {
+    font-size: var(--text-lg);
+    font-weight: 700;
+    color: var(--text-primary);
+    text-decoration: none;
+    letter-spacing: -0.02em;
+}
+
+.actions {
+    display: flex;
+    gap: var(--space-2);
+}
